@@ -20,3 +20,6 @@ Aquí se encuentran los enlaces y recursos complementarios para las clases.
 *[colisa](https://youtu.be/-ABKBERP1GM?si=y568oG1wmiDKcL3T)
 *[newton raphson](https://youtu.be/n53t8CtaLrM?si=M0TuZx6dHCnTibvo)
 *[WM descarga] (https://youtu.be/-5I9ZlZXPfA?si=-mZV61vabt90B9CA)
+## instalacion driver para esp32
+https://youtu.be/Hcj1CokUa68?si=nDfzsrN0ZNsYi7AI
+
