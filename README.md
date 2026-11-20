@@ -22,4 +22,8 @@ Aquí se encuentran los enlaces y recursos complementarios para las clases.
 *[WM descarga] (https://youtu.be/-5I9ZlZXPfA?si=-mZV61vabt90B9CA)
 ## instalacion driver para esp32
 https://youtu.be/Hcj1CokUa68?si=nDfzsrN0ZNsYi7AI
-
+## 🔗 Enlaces Importantes semana 5
+*[analisis de posicion mecanismo multilazo](https://youtu.be/APz-ONa-BxE?si=3M93hwbDd_gelAXO)
+*[L shaped bracket mechanism](https://youtu.be/uJHdJANaheE?si=L8n3DGXqepL_d9nZ)
+*[analisis de velocidad](https://youtu.be/1-OrRQ2DY6c?si=PmjOOhjZUACr7k1i)
+*[analisis de velocidad simulink/matlab](https://youtu.be/BdWN8vg0usw?si=VDLwGyFTKBvA7qb0)
