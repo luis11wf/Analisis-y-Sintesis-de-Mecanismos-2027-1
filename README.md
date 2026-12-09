@@ -27,3 +27,6 @@ https://youtu.be/Hcj1CokUa68?si=nDfzsrN0ZNsYi7AI
 *[L shaped bracket mechanism](https://youtu.be/uJHdJANaheE?si=L8n3DGXqepL_d9nZ)
 *[analisis de velocidad](https://youtu.be/1-OrRQ2DY6c?si=PmjOOhjZUACr7k1i)
 *[analisis de velocidad simulink/matlab](https://youtu.be/BdWN8vg0usw?si=VDLwGyFTKBvA7qb0)
+## 🔗 Enlaces Importantes semana 6
+*[aceleracion de coriolis](https://youtu.be/w0Rr6UJGhS4?si=WRD5GdEImw8wA6Ee)
+*[efecto coriolis](https://youtube.com/shorts/D_7YcG8Sk34?si=jkN0EH1MX-cjAPH7)
